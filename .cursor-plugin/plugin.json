@@ -9,6 +9,7 @@
   },
   "homepage": "https://openmarket.io/",
   "repository": "https://github.com/frens-app/openmarket-plugin",
+  "license": "MIT",
   "logo": "assets/logo.png",
   "keywords": [
     "used",
