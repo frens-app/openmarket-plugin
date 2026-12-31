@@ -14,7 +14,9 @@ marketplace login or API key. Free with shared limits.
 
 ## Install
 
-- **Cursor:** install Openmarket from the [Cursor Marketplace](https://cursor.com/marketplace).
+- **Cursor:** when Openmarket is in the [Cursor Marketplace](https://cursor.com/marketplace),
+  install it from there. Until then, add the server to `.cursor/mcp.json` with
+  the contents of [`mcp.json`](mcp.json).
 - **Claude Code:** `claude plugin marketplace add frens-app/openmarket-plugin`,
   then `claude plugin install openmarket@openmarket`.
 
@@ -39,3 +41,8 @@ research, not bulk collection.
 
 Openmarket is independent and is not affiliated with, endorsed by, or sponsored
 by Meta Platforms, Inc., eBay Inc. or Vinted.
+
+## License
+
+[MIT](LICENSE). The license covers the files in this repository. It does not
+cover the Openmarket server or the Openmarket name and logo.
