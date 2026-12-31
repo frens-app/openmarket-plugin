@@ -12,6 +12,22 @@ marketplace login or API key. Free with shared limits.
 - **Skill:** `find-used-listings` tells the agent how to choose a marketplace,
   search and present the results.
 
+## What the plugin sends
+
+The plugin runs no code on your computer. It has no hooks, scripts or local
+servers. The skill is a text file of instructions for the agent.
+
+When the agent calls a tool, it sends Openmarket your search words, price
+limits, the place or country, and listing ids. Openmarket sends the search to
+the marketplace you choose: Facebook Marketplace, eBay or Vinted. A US street
+address goes to the US Census geocoder, and a place that Openmarket can't match
+may go to Geoapify. Your client loads listing photos from the marketplaces'
+image servers and map tiles from OpenFreeMap.
+
+The server needs no account, login or API key. The
+[privacy policy](https://openmarket.io/privacy) says what Openmarket keeps and
+for how long.
+
 ## Install
 
 - **Cursor:** when Openmarket is in the [Cursor Marketplace](https://cursor.com/marketplace),
