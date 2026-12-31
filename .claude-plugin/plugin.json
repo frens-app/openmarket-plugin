@@ -1,0 +1,28 @@
+{
+  "name": "openmarket",
+  "displayName": "Openmarket",
+  "version": "1.0.0",
+  "description": "Search used and local listings on Facebook Marketplace, eBay and Vinted. Compare prices and browse photos without a marketplace login.",
+  "author": {
+    "name": "Openmarket",
+    "email": "support@frens.lol",
+    "url": "https://openmarket.io/"
+  },
+  "homepage": "https://openmarket.io/",
+  "repository": "https://github.com/frens-app/openmarket-plugin",
+  "keywords": [
+    "used",
+    "secondhand",
+    "marketplace",
+    "local",
+    "shopping",
+    "facebook marketplace",
+    "ebay",
+    "vinted"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://openmarket.io/mcp",
+  "supportUrl": "https://openmarket.io/about#support",
+  "privacyPolicyUrl": "https://openmarket.io/privacy",
+  "termsOfServiceUrl": "https://openmarket.io/terms"
+}

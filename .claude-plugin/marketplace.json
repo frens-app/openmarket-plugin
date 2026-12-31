@@ -1,0 +1,15 @@
+{
+  "name": "openmarket",
+  "owner": {
+    "name": "Openmarket"
+  },
+  "metadata": {
+    "description": "Search used and local listings on Facebook Marketplace, eBay and Vinted."
+  },
+  "plugins": [
+    {
+      "name": "openmarket",
+      "source": "./"
+    }
+  ]
+}
