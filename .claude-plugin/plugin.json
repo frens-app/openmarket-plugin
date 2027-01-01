@@ -21,7 +21,7 @@
     "ebay",
     "vinted"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://openmarket.io/mcp",
   "supportUrl": "https://openmarket.io/about#support",
   "privacyPolicyUrl": "https://openmarket.io/privacy",
