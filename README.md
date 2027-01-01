@@ -31,7 +31,7 @@ The server needs no account, login or API key. You can learn more in the
   install it from there. Until then, add the server to `.cursor/mcp.json` with
   the contents of [`mcp.json`](mcp.json).
 - **Claude Code:** `claude plugin marketplace add frens-app/openmarket-plugin`,
-  then `claude plugin install openmarket@openmarket`.
+  then `claude plugin install openmarket-mcp@openmarket`.
 
 ## Try asking
 

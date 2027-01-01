@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "openmarket",
+      "name": "openmarket-mcp",
       "source": "./"
     }
   ]

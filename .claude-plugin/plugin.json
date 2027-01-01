@@ -1,6 +1,6 @@
 {
-  "name": "openmarket",
-  "displayName": "Openmarket",
+  "name": "openmarket-mcp",
+  "displayName": "Openmarket MCP",
   "version": "1.0.0",
   "description": "Search used and local listings on Facebook Marketplace, eBay and Vinted. Compare prices and browse photos without a marketplace login.",
   "author": {
