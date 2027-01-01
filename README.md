@@ -14,19 +14,16 @@ marketplace login or API key. Free with shared limits.
 
 ## What the plugin sends
 
-The plugin runs no code on your computer. It has no hooks, scripts or local
-servers. The skill is a text file of instructions for the agent.
+The plugin runs no code on your computer.
 
 When the agent calls a tool, it sends Openmarket your search words, price
 limits, the place or country, and listing ids. Openmarket sends the search to
-the marketplace you choose: Facebook Marketplace, eBay or Vinted. A US street
-address goes to the US Census geocoder, and a place that Openmarket can't match
-may go to Geoapify. Your client loads listing photos from the marketplaces'
-image servers and map tiles from OpenFreeMap.
+the marketplace you choose: Facebook Marketplace, eBay or Vinted. A street
+address is sent to the US Census geocoder or Geoapify to identify the place.
+Your client loads listing photos from the marketplaces' image servers.
 
-The server needs no account, login or API key. The
-[privacy policy](https://openmarket.io/privacy) says what Openmarket keeps and
-for how long.
+The server needs no account, login or API key. You can learn more in the
+[privacy policy](https://openmarket.io/privacy).
 
 ## Install
 
